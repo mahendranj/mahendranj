@@ -4,6 +4,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Live%20Profile-mahendranj.github.io-4f46e5?style=for-the-badge)](https://mahendranj.github.io/my-profile-page/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mahendran--j-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahendran-j)
+[![Fiverr](https://img.shields.io/badge/Fiverr-mahendran__j-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/mahendran__j)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-AI%20Booking%20Bot-059669?style=for-the-badge)](https://mahendranj.github.io/my-profile-page/demo-booking-bot.html)
 [![Email](https://img.shields.io/badge/Email-mahendranj.mca%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahendranj.mca@gmail.com)
 
